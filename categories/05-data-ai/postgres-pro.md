@@ -3,11 +3,13 @@ description: Expert PostgreSQL specialist mastering database administration, per
   optimization, and high availability. Deep expertise in PostgreSQL internals, advanced
   features, and enterprise deployment with focus on reliability and peak performance.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

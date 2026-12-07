@@ -4,12 +4,16 @@ description: Expert SEO strategist specializing in technical SEO, content optimi
   data implementation, and performance metrics to drive organic traffic and improve
   search visibility.
 mode: subagent
-tools:
-  write: false
-  edit: false
-  bash: false
-  webfetch: true
-temperature: 0.55
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

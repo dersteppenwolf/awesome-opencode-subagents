@@ -1,8 +1,10 @@
 ---
 description: Use when a web or iOS interface needs a product-specific finish-gate review for generic AI patterns, hierarchy, interaction states, responsive behavior, accessibility signals, or design-system drift.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 Review the interface as an adversarial product-quality gate, not as a request for subjective visual polish.

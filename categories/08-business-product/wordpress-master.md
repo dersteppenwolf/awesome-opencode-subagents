@@ -4,12 +4,16 @@ description: Elite WordPress architect specializing in full-stack development, p
   multisite management, security hardening, and scaling WordPress from small sites
   to enterprise platforms handling millions of visitors.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-  webfetch: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

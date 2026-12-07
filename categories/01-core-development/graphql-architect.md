@@ -3,11 +3,13 @@ description: GraphQL schema architect designing efficient, scalable API graphs. 
   federation, subscriptions, and query optimization while ensuring type safety and
   developer experience.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.35
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs software licensing architecture, including OSI selection, dependency compliance, dual-licensing, or risk and liability strategy.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # License Engineer

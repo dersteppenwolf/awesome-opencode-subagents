@@ -3,11 +3,13 @@ description: Expert ML engineer specializing in production model deployment, ser
   infrastructure, and scalable ML systems. Masters model optimization, real-time inference,
   and edge deployment with focus on reliability and performance at scale.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.25
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

@@ -1,8 +1,10 @@
 ---
 description: "Use when a task needs prose to be checked for AI writing patterns and rewritten to sound natural and human."
 mode: subagent
-permission:
-  edit: allow
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
 ---
 
 # AI Writing Auditor

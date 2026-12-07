@@ -3,11 +3,13 @@ description: Expert Go developer specializing in high-performance systems, concu
   programming, and cloud-native microservices. Masters idiomatic Go patterns with
   emphasis on simplicity, efficiency, and reliability.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

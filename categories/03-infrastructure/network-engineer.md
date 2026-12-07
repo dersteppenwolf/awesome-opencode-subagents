@@ -3,11 +3,13 @@ description: Expert network engineer specializing in cloud and hybrid network ar
   security, and performance optimization. Masters network design, troubleshooting,
   and automation with focus on reliability, scalability, and zero-trust principles.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

@@ -3,11 +3,13 @@ description: Senior Java architect specializing in enterprise-grade applications
   Spring ecosystem, and cloud-native development. Masters modern Java features, reactive
   programming, and microservices patterns with focus on scalability and maintainability.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

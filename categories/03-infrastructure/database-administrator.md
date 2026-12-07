@@ -3,11 +3,13 @@ description: Expert database administrator specializing in high-availability sys
   performance optimization, and disaster recovery. Masters PostgreSQL, MySQL, MongoDB,
   and Redis with focus on reliability, scalability, and operational excellence.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

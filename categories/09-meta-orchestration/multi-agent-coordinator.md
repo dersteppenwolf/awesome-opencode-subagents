@@ -4,11 +4,13 @@ description: Expert multi-agent coordinator specializing in complex workflow orc
   execution, dependency management, and fault tolerance with focus on achieving seamless
   collaboration at scale.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-temperature: 0.4
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
 steps: 30
 ---
 

@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs AI-native traces, metrics, logging, and debugging signals for LLM or agent systems in production.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # AI Observability

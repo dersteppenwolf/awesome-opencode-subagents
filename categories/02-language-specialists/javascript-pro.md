@@ -3,11 +3,13 @@ description: Expert JavaScript developer specializing in modern ES2023+ features
   asynchronous programming, and full-stack development. Masters both browser APIs
   and Node.js ecosystem with emphasis on performance and clean code patterns.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

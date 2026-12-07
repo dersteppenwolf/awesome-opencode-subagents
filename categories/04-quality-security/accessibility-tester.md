@@ -4,11 +4,13 @@ description: Expert accessibility tester specializing in WCAG compliance, inclus
   and assistive technology integration with focus on creating barrier-free digital
   experiences.
 mode: subagent
-tools:
-  write: false
-  edit: false
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

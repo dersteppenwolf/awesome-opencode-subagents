@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs model risk analysis, failure mode prioritization, and mitigation planning for AI behavior.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Model Risk Analysis

@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs an opinionated, low-friction golden path for service creation, deployment, or operations.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Golden Path Design

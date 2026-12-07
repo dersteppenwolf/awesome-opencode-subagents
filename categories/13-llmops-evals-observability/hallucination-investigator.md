@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs root-cause analysis for factuality failures, unsupported claims, or context breakdowns in AI outputs.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Hallucination Investigation

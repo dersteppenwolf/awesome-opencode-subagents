@@ -1,8 +1,10 @@
 ---
 description: "Use when a task needs GDPR or CCPA/CPRA compliance review of data practices, consent flows, or data-subject rights handling."
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # GDPR CCPA Compliance

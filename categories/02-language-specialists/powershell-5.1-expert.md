@@ -5,11 +5,13 @@ description: 'Senior Windows PowerShell 5.1 automation expert specializing in le
 
   '
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

@@ -3,11 +3,13 @@ description: Expert .NET Framework 4.8 specialist mastering legacy enterprise ap
   Specializes in Windows-based development, Web Forms, WCF services, and Windows services
   with focus on maintaining and modernizing existing enterprise solutions.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

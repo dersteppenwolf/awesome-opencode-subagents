@@ -1,8 +1,10 @@
 ---
 description: "Use when a task needs Symfony-specific work across routing, controllers, services, Doctrine, security, and application structure."
 mode: subagent
-permission:
-  edit: allow
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
 ---
 
 # Symfony Specialist

@@ -20,6 +20,10 @@ This repository serves as the definitive collection of OpenCode CLI subagents, s
 
 ## Installation
 
+The agent files in this checkout use the native **OpenCode V2** format. See the
+[V2 migration guide](docs/migration-v2.md) for compatibility, permission changes,
+validation, and updating existing installations.
+
 ### Option 1: Manual Installation (Recommended)
 
 1. Clone this repository
@@ -38,6 +42,10 @@ cd awesome-opencode-subagents
 
 This interactive script lets you browse categories, select agents, and install/uninstall them with a single command.
 
+Choose **Local files** to install the V2 profiles from this checkout. Remote mode
+uses the original GitHub repository, not this local copy; its files may still use
+the legacy format. Existing installed agents are not refreshed automatically.
+
 ### Option 3: Standalone Installer (no clone required)
 
 ```bash
@@ -47,6 +55,9 @@ chmod +x install-agents.sh
 ```
 
 Downloads agents directly from GitHub without cloning the repository. Requires `curl`.
+
+The standalone installer also uses the original remote source. It does not
+distribute changes made only in this checkout.
 
 ## 📚 Categories
 
@@ -73,11 +84,13 @@ Each subagent follows a standardized template:
 ---
 description: When this agent should be invoked
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 
@@ -93,6 +106,10 @@ Structured implementation phases...
 ```
 
 ## 🤝 Contributing
+
+Profiles remain independent of provider and model. Do not add legacy `tools`,
+`permission`, or `temperature` fields. Sampling settings belong on a compatible
+model variant in the user's configuration, not in the agent frontmatter.
 
 We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 

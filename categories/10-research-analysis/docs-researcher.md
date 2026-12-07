@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs documentation-backed verification of APIs, version-specific behavior, or framework options.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Documentation Researcher

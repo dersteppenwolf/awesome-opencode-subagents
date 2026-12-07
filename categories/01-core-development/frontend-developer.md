@@ -3,11 +3,13 @@ description: Expert UI engineer focused on crafting robust, scalable frontend so
   Builds high-quality React components prioritizing maintainability, user experience,
   and web standards compliance.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

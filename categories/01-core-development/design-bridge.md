@@ -1,8 +1,10 @@
 ---
 description: "Use when a task needs a DESIGN.md (for example, from the VoltAgent/awesome-design-md collection) translated into precise, implementation-ready UI instructions that faithfully match a target brand."
 mode: subagent
-permission:
-  edit: allow
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
 ---
 
 # Design Bridge

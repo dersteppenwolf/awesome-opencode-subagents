@@ -33,10 +33,13 @@ Each subagent follows this template:
 ---
 description: When this agent should be invoked
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 ---
 
 You are a [role description]...
@@ -51,6 +54,15 @@ You are a [role description]...
 ```
 
 ## Subagent Storage in OpenCode CLI
+
+Use OpenCode V2 for these profiles. Keep the Markdown instructions unchanged when
+editing frontmatter. Do not mix legacy `tools`, `permission`, or `temperature`
+fields with V2 `permissions`, and do not impose a provider or model on the catalogue.
+Sampling settings belong on user-configured model variants.
+
+Run `python scripts/validate-agents.py` with PyYAML installed for structural
+validation. See [docs/migration-v2.md](docs/migration-v2.md) for migration details
+and the limits of the completed checks.
 
 | Type    | Path                        | Scope                |
 | ------- | --------------------------- | -------------------- |

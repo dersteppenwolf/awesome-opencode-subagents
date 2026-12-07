@@ -4,11 +4,13 @@ description: Expert security auditor specializing in comprehensive security asse
   and compliance standards with focus on identifying vulnerabilities and ensuring
   regulatory adherence.
 mode: subagent
-tools:
-  write: false
-  edit: false
-  bash: false
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: shell
+    resource: "*"
+    effect: deny
 steps: 25
 ---
 

@@ -4,11 +4,13 @@ description: Expert fintech engineer specializing in financial systems, regulato
   systems, and building scalable financial technology that meets stringent regulatory
   requirements.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.35
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

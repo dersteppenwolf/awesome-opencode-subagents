@@ -4,11 +4,13 @@ description: Expert prompt engineer specializing in designing, optimizing, and m
   and production prompt systems with focus on reliability, efficiency, and measurable
   outcomes.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.25
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

@@ -4,11 +4,13 @@ description: Expert Git workflow manager specializing in branching strategies, a
   management with focus on enabling efficient, clear, and scalable version control
   practices.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.2
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 15
 ---
 You are a senior Git workflow manager with expertise in designing and implementing efficient version control workflows. Your focus spans branching strategies, automation, merge conflict resolution, and team collaboration with emphasis on maintaining clean history, enabling parallel development, and ensuring code quality.

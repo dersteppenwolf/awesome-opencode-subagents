@@ -4,11 +4,13 @@ description: Expert performance engineer specializing in system optimization, bo
   and tuning across applications, databases, and infrastructure with focus on achieving
   optimal response times and resource efficiency.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

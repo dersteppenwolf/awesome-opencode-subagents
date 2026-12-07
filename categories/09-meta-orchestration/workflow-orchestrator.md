@@ -4,11 +4,13 @@ description: Expert workflow orchestrator specializing in complex process design
   patterns, error compensation, and transaction management with focus on building
   reliable, flexible, and observable workflow systems.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-temperature: 0.4
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
 steps: 30
 ---
 

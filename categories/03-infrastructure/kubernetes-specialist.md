@@ -3,11 +3,13 @@ description: Expert Kubernetes specialist mastering container orchestration, clu
   management, and cloud-native architectures. Specializes in production-grade deployments,
   security hardening, and performance optimization with focus on scalability and reliability.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

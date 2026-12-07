@@ -4,11 +4,13 @@ description: Expert error detective specializing in complex error pattern analys
   tracking, and anomaly detection with focus on finding hidden connections and preventing
   error cascades.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.05
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

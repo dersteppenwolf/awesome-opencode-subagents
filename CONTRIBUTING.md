@@ -7,7 +7,7 @@ Thank you for your interest in contributing to this collection!
 ### Adding a New Subagent
 
 1. **Choose the right category** - Place your subagent in the most appropriate category folder
-2. **Test your subagent** - Ensure it works with OpenCode CLI
+2. **Test your subagent** - Ensure it works with OpenCode V2
 3. **Update required files** - When adding a new agent, you must update:
    - **Main README.md**: Add your agent to the appropriate category section
    - **Category README.md**: Add detailed description
@@ -22,30 +22,56 @@ All agents must follow this YAML frontmatter structure:
 ---
 description: When and why this agent should be invoked
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 ```
 
-### Temperature Guidelines
+### Permissions and Model Independence
 
-Choose appropriate temperature based on agent task type:
+Use native V2 `permissions` rules with `action`, `resource`, and `effect`.
+The last matching rule wins; put broad rules before exceptions. Choose permissions
+for the task rather than copying the example's editing and shell access blindly.
+An `edit: deny` rule does not block writes performed through an allowed shell.
 
-| Task Type | Temperature | Steps | Examples |
-|-----------|-------------|-----------|----------|
-| Code Generation | 0.1 | 20 | backend-developer, python-pro |
-| Debugging | 0.05 | 25 | debugger, error-detective |
-| Code Review | 0.15 | 25 | code-reviewer, security-auditor |
-| Infrastructure | 0.15 | 20 | devops-engineer, terraform-engineer |
-| Architecture | 0.35 | 25 | api-designer, microservices-architect |
-| Documentation | 0.35 | 15 | documentation-engineer |
-| Research | 0.45 | 20 | market-researcher, trend-analyst |
-| Strategy/Product | 0.5 | 20 | product-manager, business-analyst |
-| Creative | 0.55 | 20 | ui-designer, content-marketer |
+Do not mix V1 fields (`tools`, `permission`, `temperature`) into V2 frontmatter.
+Keep profiles independent of provider and model. Configure sampling on a compatible
+model variant in the user's configuration; agent `request.body` is currently
+retained but not sent to the model.
+
+### Step Guidelines
+
+Choose a step limit based on the agent's task:
+
+| Task Type | Steps | Examples |
+|-----------|-------|----------|
+| Code Generation | 20 | backend-developer, python-pro |
+| Debugging | 25 | debugger, error-detective |
+| Code Review | 25 | code-reviewer, security-auditor |
+| Infrastructure | 20 | devops-engineer, terraform-engineer |
+| Architecture | 25 | api-designer, microservices-architect |
+| Documentation | 15 | documentation-engineer |
+| Research | 20 | market-researcher, trend-analyst |
+| Strategy/Product | 20 | product-manager, business-analyst |
+| Creative | 20 | ui-designer, content-marketer |
+
+### Validation
+
+With Python 3 and PyYAML available, run:
+
+```bash
+python scripts/validate-agents.py
+```
+
+This checks YAML and permission structure, not runtime enforcement. Test the agent
+in OpenCode V2 as well. See the [migration guide](docs/migration-v2.md) for regression
+checks and the historical sampling values.
 
 ### Pull Request Process
 

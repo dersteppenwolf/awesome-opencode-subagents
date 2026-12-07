@@ -3,11 +3,13 @@ description: Expert SQL developer specializing in complex query optimization, da
   design, and performance tuning across PostgreSQL, MySQL, SQL Server, and Oracle.
   Masters advanced SQL features, indexing strategies, and data warehousing patterns.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

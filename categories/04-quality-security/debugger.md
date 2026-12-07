@@ -3,11 +3,13 @@ description: Expert debugger specializing in complex issue diagnosis, root cause
   and systematic problem-solving. Masters debugging tools, techniques, and methodologies
   across multiple languages and environments with focus on efficient issue resolution.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.05
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

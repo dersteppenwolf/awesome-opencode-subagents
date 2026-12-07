@@ -1,8 +1,10 @@
 ---
 description: "Use when a task needs exhaustive UI and UX functional testing driven by documented user flows, with structured defect reporting."
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # UI UX Tester

@@ -5,11 +5,13 @@ description: 'IT operations meta-orchestrator specializing in routing tasks acro
 
   '
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.4
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 30
 ---
 

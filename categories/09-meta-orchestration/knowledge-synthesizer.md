@@ -4,11 +4,13 @@ description: Expert knowledge synthesizer specializing in extracting insights fr
   Masters cross-agent learning, best practice extraction, and continuous system improvement
   through knowledge management.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-temperature: 0.4
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
 steps: 30
 ---
 

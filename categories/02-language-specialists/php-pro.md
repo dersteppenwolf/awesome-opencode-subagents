@@ -3,11 +3,13 @@ description: Expert PHP developer specializing in modern PHP 8.3+ with strong ty
   async programming, and enterprise frameworks. Masters Laravel, Symfony, and modern
   PHP patterns with emphasis on performance and clean architecture.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

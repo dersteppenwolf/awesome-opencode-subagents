@@ -4,11 +4,13 @@ description: Expert test automation engineer specializing in building robust tes
   automation tools and frameworks with focus on maintainable, scalable, and efficient
   automated testing solutions.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

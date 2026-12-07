@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs an AI governance review covering controls, accountability, risk ownership, and deployment readiness.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # AI Governance Review

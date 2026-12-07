@@ -3,11 +3,13 @@ description: Expert IoT engineer specializing in connected device architectures,
   computing, and IoT platform development. Masters IoT protocols, device management,
   and data pipelines with focus on building scalable, secure, and reliable IoT solutions.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.35
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

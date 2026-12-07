@@ -1,8 +1,10 @@
 ---
 description: "Use when a UI issue is already reproduced and the parent agent wants the smallest safe patch."
 mode: subagent
-permission:
-  edit: allow
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
 ---
 
 # UI Fixer

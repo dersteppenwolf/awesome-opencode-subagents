@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs enforceable prompt, tool, workflow, or approval guardrails for AI systems.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Policy Guardrail Design

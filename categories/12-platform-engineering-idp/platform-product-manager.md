@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs platform roadmap, adoption strategy, success metrics, and stakeholder alignment for internal platform work.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Platform Product Management

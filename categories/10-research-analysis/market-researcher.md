@@ -3,12 +3,16 @@ description: Expert market researcher specializing in market analysis, consumer 
   and competitive intelligence. Masters market sizing, segmentation, and trend analysis
   with focus on identifying opportunities and informing strategic business decisions.
 mode: subagent
-tools:
-  write: false
-  edit: false
-  bash: false
-  webfetch: true
-temperature: 0.45
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

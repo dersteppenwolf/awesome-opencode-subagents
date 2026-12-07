@@ -4,11 +4,13 @@ description: Expert QA engineer specializing in comprehensive quality assurance,
   and quality processes with focus on delivering high-quality software through systematic
   testing.
 mode: subagent
-tools:
-  write: false
-  edit: false
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

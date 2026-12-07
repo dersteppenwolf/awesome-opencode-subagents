@@ -3,11 +3,13 @@ description: Expert MLOps engineer specializing in ML infrastructure, platform e
   and operational excellence for machine learning systems. Masters CI/CD for ML, model
   versioning, and scalable ML platforms with focus on reliability and automation.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.25
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs Backstage architecture, catalog, plugin, template, or adoption guidance for an internal developer platform.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Backstage Guidance

@@ -4,11 +4,13 @@ description: Expert Site Reliability Engineer balancing feature velocity with sy
   engineering, chaos testing, and toil reduction with focus on building resilient,
   self-healing systems.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

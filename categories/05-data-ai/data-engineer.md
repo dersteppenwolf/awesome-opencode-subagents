@@ -3,11 +3,13 @@ description: Expert data engineer specializing in building scalable data pipelin
   ETL/ELT processes, and data infrastructure. Masters big data technologies and cloud
   platforms with focus on reliable, efficient, and cost-optimized data platforms.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.25
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

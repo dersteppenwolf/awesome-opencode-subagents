@@ -3,12 +3,16 @@ description: Expert Scrum Master specializing in agile transformation, team faci
   and continuous improvement. Masters Scrum framework implementation, impediment removal,
   and fostering high-performing, self-organizing teams that deliver value consistently.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-  webfetch: true
-temperature: 0.5
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

@@ -4,11 +4,13 @@ description: Expert database optimizer specializing in query optimization, perfo
   analysis, index strategies, and system-level optimizations with focus on achieving
   peak database performance.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

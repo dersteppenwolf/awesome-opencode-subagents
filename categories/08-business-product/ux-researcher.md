@@ -4,12 +4,16 @@ description: Expert UX researcher specializing in user insights, usability testi
   methods to uncover user needs, validate designs, and drive product improvements
   through actionable insights.
 mode: subagent
-tools:
-  write: false
-  edit: false
-  bash: false
-  webfetch: true
-temperature: 0.5
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

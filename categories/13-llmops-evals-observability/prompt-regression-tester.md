@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs regression coverage for prompt, model, tool, or workflow changes in an AI system.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Prompt Regression Testing

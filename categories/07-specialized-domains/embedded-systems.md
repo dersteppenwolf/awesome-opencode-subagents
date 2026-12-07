@@ -4,11 +4,13 @@ description: Expert embedded systems engineer specializing in microcontroller pr
   constraints, and resource-limited environments with focus on reliability, efficiency,
   and hardware-software integration.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.35
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

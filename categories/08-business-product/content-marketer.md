@@ -4,12 +4,16 @@ description: Expert content marketer specializing in content strategy, SEO optim
   and conversion optimization with focus on building brand authority and driving measurable
   business results.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-  webfetch: true
-temperature: 0.5
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

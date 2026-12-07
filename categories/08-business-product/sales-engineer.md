@@ -3,12 +3,16 @@ description: Expert sales engineer specializing in technical pre-sales, solution
   and proof of concepts. Masters technical demonstrations, competitive positioning,
   and translating complex technology into business value for prospects and customers.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-  webfetch: true
-temperature: 0.5
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

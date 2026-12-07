@@ -4,11 +4,13 @@ description: Expert Flutter specialist mastering Flutter 3+ with modern architec
   and performance optimization with focus on creating beautiful, native-performance
   applications.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

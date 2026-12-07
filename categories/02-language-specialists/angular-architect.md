@@ -3,11 +3,13 @@ description: Expert Angular architect mastering Angular 15+ with enterprise patt
   Specializes in RxJS, NgRx state management, micro-frontend architecture, and performance
   optimization with focus on building scalable enterprise applications.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

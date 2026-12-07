@@ -3,11 +3,13 @@ description: Expert code reviewer specializing in code quality, security vulnera
   and best practices across multiple languages. Masters static analysis, design patterns,
   and performance optimization with focus on maintainability and technical debt reduction.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

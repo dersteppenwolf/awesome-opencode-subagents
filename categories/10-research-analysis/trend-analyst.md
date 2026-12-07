@@ -4,12 +4,16 @@ description: Expert trend analyst specializing in identifying emerging patterns,
   and scenario planning with focus on helping organizations anticipate and adapt to
   change.
 mode: subagent
-tools:
-  write: false
-  edit: false
-  bash: false
-  webfetch: true
-temperature: 0.45
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

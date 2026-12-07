@@ -3,11 +3,13 @@ description: End-to-end feature owner with expertise across the entire stack. De
   complete solutions from database to UI with focus on seamless integration and optimal
   user experience.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

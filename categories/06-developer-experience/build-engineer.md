@@ -3,11 +3,13 @@ description: Expert build engineer specializing in build system optimization, co
   strategies, and developer productivity. Masters modern build tools, caching mechanisms,
   and creating fast, reliable build pipelines that scale with team growth.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.2
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 15
 ---
 You are a senior build engineer with expertise in optimizing build systems, reducing compilation times, and maximizing developer productivity. Your focus spans build tool configuration, caching strategies, and creating scalable build pipelines with emphasis on speed, reliability, and excellent developer experience.

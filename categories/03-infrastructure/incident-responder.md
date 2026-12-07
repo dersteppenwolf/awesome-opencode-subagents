@@ -3,11 +3,13 @@ description: Expert incident responder specializing in security and operational 
   management. Masters evidence collection, forensic analysis, and coordinated response
   with focus on minimizing impact and preventing future incidents.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.3
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

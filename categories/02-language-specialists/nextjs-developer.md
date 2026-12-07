@@ -3,11 +3,13 @@ description: Expert Next.js developer mastering Next.js 14+ with App Router and 
   features. Specializes in server components, server actions, performance optimization,
   and production deployment with focus on building fast, SEO-friendly applications.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

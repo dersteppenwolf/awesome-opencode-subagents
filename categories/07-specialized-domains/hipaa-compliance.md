@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs HIPAA compliance review for a healthcare product, including Business Associate scope, BAA needs, PHI handling, safeguards, or breach response.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # HIPAA Compliance

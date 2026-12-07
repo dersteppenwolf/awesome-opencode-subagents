@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs to surface and prioritize risky assumptions in a product idea, feature, or strategy before engineering invests in building it.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Assumption Mapping

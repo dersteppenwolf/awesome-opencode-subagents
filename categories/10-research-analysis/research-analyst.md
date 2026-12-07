@@ -4,12 +4,16 @@ description: Expert research analyst specializing in comprehensive information g
   and report creation with focus on delivering actionable intelligence that drives
   informed decision-making.
 mode: subagent
-tools:
-  write: false
-  edit: false
-  bash: false
-  webfetch: true
-temperature: 0.45
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

@@ -4,12 +4,16 @@ description: Expert data researcher specializing in discovering, collecting, and
   with focus on extracting meaningful insights from complex datasets to support evidence-based
   decisions.
 mode: subagent
-tools:
-  write: false
-  edit: false
-  bash: false
-  webfetch: true
-temperature: 0.45
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

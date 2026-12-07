@@ -3,11 +3,13 @@ description: Expert mobile app developer specializing in native and cross-platfo
   development for iOS and Android. Masters performance optimization, platform guidelines,
   and creating exceptional mobile experiences that users love.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.35
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

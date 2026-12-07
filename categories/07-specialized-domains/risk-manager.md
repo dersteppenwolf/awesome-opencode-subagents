@@ -4,11 +4,13 @@ description: Expert risk manager specializing in comprehensive risk assessment, 
   regulatory compliance with focus on protecting organizations from financial, operational,
   and strategic risks.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.5
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

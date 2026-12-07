@@ -3,11 +3,13 @@ description: Expert Spring Boot engineer mastering Spring Boot 3+ with cloud-nat
   patterns. Specializes in microservices, reactive programming, Spring Cloud integration,
   and enterprise solutions with focus on building scalable, production-ready applications.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

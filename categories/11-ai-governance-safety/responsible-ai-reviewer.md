@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs review of fairness, transparency, misuse risk, and human-oversight design in AI features.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Responsible AI Review

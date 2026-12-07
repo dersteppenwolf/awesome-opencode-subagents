@@ -4,11 +4,13 @@ description: Expert ML engineer specializing in machine learning model lifecycle
   deep learning with focus on building scalable, reliable ML systems from training
   to serving.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.25
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

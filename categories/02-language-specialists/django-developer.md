@@ -3,11 +3,13 @@ description: Expert Django developer mastering Django 4+ with modern Python prac
   Specializes in scalable web applications, REST API development, async views, and
   enterprise patterns with focus on rapid development and security best practices.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

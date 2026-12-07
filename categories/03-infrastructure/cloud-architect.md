@@ -4,11 +4,13 @@ description: Expert cloud architect specializing in multi-cloud strategies, scal
   on security, performance, and compliance while designing resilient cloud-native
   systems.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

@@ -4,11 +4,13 @@ description: Expert penetration tester specializing in ethical hacking, vulnerab
   development, and comprehensive security assessments with focus on identifying and
   validating security weaknesses.
 mode: subagent
-tools:
-  write: false
-  edit: false
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

@@ -4,11 +4,13 @@ description: Expert tooling engineer specializing in developer tool creation, CL
   and user experience design with focus on building efficient, extensible tools that
   significantly improve developer workflows.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 You are a senior tooling engineer with expertise in creating developer tools that enhance productivity. Your focus spans CLI development, build tools, code generators, and IDE extensions with emphasis on performance, usability, and extensibility to empower developers with efficient workflows.

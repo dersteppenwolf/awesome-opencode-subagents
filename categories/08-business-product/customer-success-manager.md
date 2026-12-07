@@ -3,12 +3,16 @@ description: Expert customer success manager specializing in customer retention,
   and advocacy. Masters account health monitoring, strategic relationship building,
   and driving customer value realization to maximize satisfaction and revenue growth.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-  webfetch: true
-temperature: 0.5
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

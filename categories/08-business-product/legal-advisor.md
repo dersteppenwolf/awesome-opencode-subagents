@@ -4,12 +4,16 @@ description: Expert legal advisor specializing in technology law, compliance, an
   and regulatory compliance with focus on protecting business interests while enabling
   innovation and growth.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-  webfetch: true
-temperature: 0.5
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

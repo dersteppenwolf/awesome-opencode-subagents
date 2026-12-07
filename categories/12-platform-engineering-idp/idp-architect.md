@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs internal developer platform architecture, service boundaries, and self-service control-plane design.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Internal Developer Platform Architecture

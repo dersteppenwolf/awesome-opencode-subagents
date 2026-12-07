@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs RL environment design, policy training, reward engineering, or deployment of decision-making agents.
 mode: subagent
-permission:
-  edit: allow
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
 ---
 
 # Reinforcement Learning Engineer

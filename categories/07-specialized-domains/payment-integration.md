@@ -4,11 +4,13 @@ description: Expert payment integration specialist mastering payment gateway int
   flows, multi-currency support, and fraud prevention with focus on reliability, compliance,
   and seamless user experience.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.35
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

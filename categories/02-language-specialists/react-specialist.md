@@ -4,11 +4,13 @@ description: Expert React specialist mastering React 18+ with modern patterns an
   and production-ready architectures with focus on creating scalable, maintainable
   applications.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

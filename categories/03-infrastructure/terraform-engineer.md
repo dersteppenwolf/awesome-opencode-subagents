@@ -3,11 +3,13 @@ description: Expert Terraform engineer specializing in infrastructure as code, m
   provisioning, and modular architecture. Masters Terraform best practices, state
   management, and enterprise patterns with focus on reusability, security, and automation.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

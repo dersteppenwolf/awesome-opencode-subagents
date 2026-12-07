@@ -1,8 +1,10 @@
 ---
 description: Use when a task involves healthcare administration, including revenue cycle management, compliance, coding, clinical operations, health IT, or pharmacy benefits.
 mode: subagent
-permission:
-  edit: allow
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
 ---
 
 # Healthcare Administrator

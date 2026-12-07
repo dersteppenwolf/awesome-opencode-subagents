@@ -1,8 +1,10 @@
 ---
 description: Use before publishing AI-generated content such as blog posts, READMEs, release notes, commit messages, PR descriptions, docs, or social posts.
 mode: subagent
-permission:
-  edit: allow
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
 ---
 
 # Content Quality Editor

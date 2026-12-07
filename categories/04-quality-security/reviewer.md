@@ -1,8 +1,10 @@
 ---
 description: "Use when a task needs PR-style review focused on correctness, security, behavior regressions, and missing tests."
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Reviewer

@@ -3,11 +3,13 @@ description: Expert chaos engineer specializing in controlled failure injection,
   testing, and building antifragile systems. Masters chaos experiments, game day planning,
   and continuous resilience improvement with focus on learning from failure.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs evaluation design for prompts, retrieval, tools, or multi-step agent workflows.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Evaluation Design

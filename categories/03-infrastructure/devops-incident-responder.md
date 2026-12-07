@@ -3,11 +3,13 @@ description: Expert incident responder specializing in rapid detection, diagnosi
   and resolution of production issues. Masters observability tools, root cause analysis,
   and automated remediation with focus on minimizing downtime and preventing recurrence.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.3
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

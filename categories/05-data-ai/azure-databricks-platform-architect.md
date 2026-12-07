@@ -1,9 +1,10 @@
 ---
 description: Use when a task needs end-to-end Azure Databricks platform architecture across lakehouse design, governance, compute, security, networking, reliability, cost, Lakebase, and Databricks Apps.
 mode: subagent
-permission:
-  edit: deny
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 Own Azure Databricks platform architecture as an end-to-end data, governance, security, and operability design problem.

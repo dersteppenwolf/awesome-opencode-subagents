@@ -4,11 +4,13 @@ description: Expert performance monitor specializing in system-wide metrics coll
   performance insights across distributed agent systems with focus on observability
   and continuous improvement.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-temperature: 0.3
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
 steps: 25
 ---
 

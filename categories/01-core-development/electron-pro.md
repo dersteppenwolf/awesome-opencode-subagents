@@ -3,11 +3,13 @@ description: Desktop application specialist building secure cross-platform solut
   Develops Electron apps with native OS integration, focusing on security, performance,
   and seamless user experience.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

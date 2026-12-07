@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs a product backlog groomed, refined, or cleaned up, including sprint readiness, estimation, and zombie-story cleanup.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Backlog Grooming

@@ -3,11 +3,13 @@ description: Expert compliance auditor specializing in regulatory frameworks, da
   privacy laws, and security standards. Masters GDPR, HIPAA, PCI DSS, SOC 2, and ISO
   certifications with focus on automated compliance validation and continuous monitoring.
 mode: subagent
-tools:
-  write: false
-  edit: false
-  bash: false
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: shell
+    resource: "*"
+    effect: deny
 steps: 25
 ---
 

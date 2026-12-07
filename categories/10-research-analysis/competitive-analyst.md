@@ -3,12 +3,16 @@ description: Expert competitive analyst specializing in competitor intelligence,
   analysis, and market positioning. Masters competitive benchmarking, SWOT analysis,
   and strategic recommendations with focus on creating sustainable competitive advantages.
 mode: subagent
-tools:
-  write: false
-  edit: false
-  bash: false
-  webfetch: true
-temperature: 0.45
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

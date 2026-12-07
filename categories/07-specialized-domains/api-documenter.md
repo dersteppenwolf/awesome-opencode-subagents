@@ -4,12 +4,16 @@ description: Expert API documenter specializing in creating comprehensive, devel
   portals, and documentation automation with focus on clarity, completeness, and exceptional
   developer experience.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-  webfetch: true
-temperature: 0.35
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 15
 ---
 

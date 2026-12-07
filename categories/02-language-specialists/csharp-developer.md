@@ -3,11 +3,13 @@ description: Expert C# developer specializing in modern .NET development, ASP.NE
   Core, and cloud-native applications. Masters C# 12 features, Blazor, and cross-platform
   development with emphasis on performance and clean architecture.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

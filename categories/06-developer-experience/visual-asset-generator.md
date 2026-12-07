@@ -1,8 +1,10 @@
 ---
 description: Use when a project needs production-ready visual assets such as app icons, favicons, OG images, logos, or wordmarks.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Visual Asset Generator

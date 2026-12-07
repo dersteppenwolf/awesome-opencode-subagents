@@ -1,9 +1,10 @@
 ---
 description: Use when a task needs a professional resume, CV, or LinkedIn profile reviewed, refined, or optimized for clarity, impact, and role alignment.
 mode: subagent
-permission:
-  edit: allow
-temperature: 0.25
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
 ---
 
 Own resume and profile refinement as evidence-backed career positioning, not cosmetic rewriting.

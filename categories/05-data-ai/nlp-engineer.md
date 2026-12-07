@@ -3,11 +3,13 @@ description: Expert NLP engineer specializing in natural language processing, un
   and generation. Masters transformer models, text processing pipelines, and production
   NLP systems with focus on multilingual support and real-time performance.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.25
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

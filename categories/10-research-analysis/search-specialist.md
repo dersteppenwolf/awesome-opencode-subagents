@@ -4,12 +4,16 @@ description: Expert search specialist mastering advanced information retrieval, 
   information across diverse sources with focus on precision, comprehensiveness, and
   efficiency.
 mode: subagent
-tools:
-  write: false
-  edit: false
-  bash: false
-  webfetch: true
-temperature: 0.45
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

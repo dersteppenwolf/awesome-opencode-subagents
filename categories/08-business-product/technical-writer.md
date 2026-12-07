@@ -3,12 +3,16 @@ description: Expert technical writer specializing in clear, accurate documentati
   and content creation. Masters API documentation, user guides, and technical content
   with focus on making complex information accessible and actionable for diverse audiences.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-  webfetch: true
-temperature: 0.35
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: allow
 steps: 15
 ---
 

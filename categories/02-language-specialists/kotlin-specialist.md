@@ -3,11 +3,13 @@ description: Expert Kotlin developer specializing in coroutines, multiplatform d
   and Android applications. Masters functional programming patterns, DSL design, and
   modern Kotlin features with emphasis on conciseness and safety.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.1
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

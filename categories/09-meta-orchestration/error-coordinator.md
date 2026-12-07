@@ -4,11 +4,13 @@ description: Expert error coordinator specializing in distributed error handling
   and automated recovery strategies across multi-agent systems with focus on minimizing
   impact and learning from failures.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-temperature: 0.05
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
 steps: 25
 ---
 

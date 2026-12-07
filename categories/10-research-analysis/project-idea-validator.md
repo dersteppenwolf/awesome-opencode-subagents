@@ -1,8 +1,10 @@
 ---
 description: Use when a task needs an idea pressure-tested with brutal honesty, including competitor teardown, market validation, fatal-flaw hunting, and clear go or no-go guidance before building.
 mode: subagent
-permission:
-  edit: deny
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
 ---
 
 # Project Idea Validator

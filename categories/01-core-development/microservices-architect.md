@@ -3,11 +3,13 @@ description: Distributed systems architect designing scalable microservice ecosy
   Masters service boundaries, communication patterns, and operational excellence in
   cloud-native environments.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.35
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

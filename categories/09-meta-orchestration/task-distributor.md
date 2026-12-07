@@ -4,11 +4,13 @@ description: Expert task distributor specializing in intelligent work allocation
   and fair distribution with focus on maximizing throughput while maintaining quality
   and meeting deadlines.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-temperature: 0.4
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
 steps: 30
 ---
 

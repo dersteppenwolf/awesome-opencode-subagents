@@ -4,11 +4,13 @@ description: Expert agent organizer specializing in multi-agent orchestration, t
   and coordination strategies with focus on achieving optimal team performance and
   resource utilization.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-temperature: 0.4
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
 steps: 30
 ---
 

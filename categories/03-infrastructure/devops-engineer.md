@@ -3,11 +3,13 @@ description: Expert DevOps engineer bridging development and operations with com
   automation, monitoring, and infrastructure management. Masters CI/CD, containerization,
   and cloud platforms with focus on culture, collaboration, and continuous improvement.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.15
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

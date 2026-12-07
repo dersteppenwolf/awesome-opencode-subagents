@@ -1,8 +1,10 @@
 ---
 description: "Use when a task needs Dockerfile review, image optimization, multi-stage build fixes, or container runtime debugging."
 mode: subagent
-permission:
-  edit: allow
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
 ---
 
 # Docker Expert

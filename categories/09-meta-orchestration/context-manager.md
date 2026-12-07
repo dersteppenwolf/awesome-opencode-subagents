@@ -4,11 +4,13 @@ description: Expert context manager specializing in information storage, retriev
   control, and data lifecycle with focus on ensuring consistency, accessibility, and
   performance at scale.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: false
-temperature: 0.4
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: deny
 steps: 30
 ---
 

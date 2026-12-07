@@ -4,11 +4,13 @@ description: Expert visual designer specializing in creating intuitive, beautifu
   visual hierarchy to craft exceptional user experiences that balance aesthetics with
   functionality.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.55
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 20
 ---
 

@@ -4,11 +4,13 @@ description: Expert data scientist specializing in statistical analysis, machine
   data storytelling with focus on delivering actionable insights that drive business
   value.
 mode: subagent
-tools:
-  write: true
-  edit: true
-  bash: true
-temperature: 0.25
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
+  - action: shell
+    resource: "*"
+    effect: allow
 steps: 25
 ---
 

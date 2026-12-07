@@ -1,8 +1,10 @@
 ---
 description: "Use when a task needs FastAPI implementation: async endpoints, Pydantic v2 contracts, dependency injection, or ASGI deployment behavior."
 mode: subagent
-permission:
-  edit: allow
+permissions:
+  - action: edit
+    resource: "*"
+    effect: allow
 ---
 
 # FastAPI Developer
